@@ -1,5 +1,5 @@
 
-# Digit Sum Counter Using Dynamic Programming
+#  Dynamic Programming
 
 ## Project Description
 This program counts how many numbers are in a given range [L, R] whose digit sum is equal to a specific value S.
