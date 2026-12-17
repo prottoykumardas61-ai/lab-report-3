@@ -22,7 +22,7 @@ It uses **Digit DP (Dynamic Programming)** to calculate the result efficiently.
 3. Enter L, R, and S.
 
 ## Example
-"C:\Users\Lenovo\OneDrive\Pictures\Pictures\Screenshots\Screenshot 2026-12-17 115316.png"
+
 **Input:**
 ```text
 Enter L, R and S: 1 100 5
